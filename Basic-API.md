@@ -1,8 +1,10 @@
-This page details the basic api for hex scripts.
+This page details the basic API for hex scripts.
+
+You can use the editor on the page to write a bot script in javascript for either player. After writing your script, press *Apply* to set that script as current. Then press *Compete* at the top of the page to run each script and display the results.
 
 ## Return
 
-Your bot should return a JS object with the shape `{x: number, y: number}` where number is an integer between 0 and 10. This return describes a coordinate/position on the hex board where (0, 0) is the top left and (10,10) is the bottom right.
+Your bot script should return a JS object with the shape `{x: number, y: number}` where number is an integer between 0 and 10. This return describes a coordinate/position on the hex board where (0, 0) is the top left and (10,10) is the bottom right.
 
 ## Arguments
 
