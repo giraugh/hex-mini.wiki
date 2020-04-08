@@ -1,6 +1,6 @@
 This page details the basic API for hex scripts.
 
-You can use the editor on the page to write a bot script in javascript for either player. After writing your script, press *Apply* to set that script as current. Then press *Compete* at the top of the page to run each script and display the results. Below is some information about what your script should do.
+You can use the editor on the page to write a bot script in javascript for either player. After writing your script, press **Apply** to set that script as current. Then press **Compete** at the top of the page to run each script and display the results. Below is some information about what your script should do.
 
 ## Return
 
